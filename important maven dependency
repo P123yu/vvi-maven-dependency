@@ -1,0 +1,36 @@
+
+==================================================================================================
+Saving env variables in springboot 
+
+<dependency>
+			<groupId>me.paulschwarz</groupId>
+			<artifactId>spring-dotenv</artifactId>
+			<version>${spring.dotenv.version}</version>
+		</dependency>
+
+
+===================================================================================================
+Storing Lists, JSON, and Lists of JSON in PostgreSQL with Spring Boot
+
+// 1. built in support 
+@JdbcTypeCode(SqlTypes.JSON)
+@Column(columnDefinition = "jsonb")
+
+
+// 2. we have to add this dependency 
+@Type(JsonType.class)
+@Column(columnDefinition = "jsonb")
+
+
+
+
+<dependency>
+ <groupId>com.vladmihalcea</groupId>
+ <artifactId>hibernate-types-60</artifactId>
+ <version>2.21.1</version>
+</dependency>
+
+
+=======================================================================================================
+
+
